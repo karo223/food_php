@@ -1,0 +1,39 @@
+
+ 
+Database SQl file included use database name 'dbfood'
+
+Features:
+
+User Side:
+-------------------------------------------------
+-> User Register and User Login with session \
+-> User can choose food type preferece Non Veg or Veg \
+-> Cart System \
+-> Order Status \
+-> Cancel Order \
+
+Restaurant Side: \
+-------------------------------------------------
+-> Register and Login \
+-> Admin Dashboard \
+-> Display multiple dishes with images \  
+
+===================================================
+
+Restaurant login Credentials \
+
+email              			password \
+-------------------------------------------------
+john@email.com				123456 \
+hoteleden@email.com			123456 \
+ddhaba@email.com			123456 \
+
+===================================================
+User login credentials \
+
+email				password \
+---------------------------------------------------
+sam@email.com			123456 \
+anish@email.com			123456 \
+rahul@email.com			123456 \
+sweta@email.com			123456 \
